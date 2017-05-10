@@ -1,9 +1,3 @@
-# M Frame
-
-[![Latest Stable Version](https://poser.pugx.org/moshi-studio/m-frame/v/stable)](https://packagist.org/packages/moshi-studio/m-frame)
-[![Total Downloads](https://poser.pugx.org/moshi-studio/m-frame/downloads)](https://packagist.org/packages/moshi-studio/m-frame)
-[![License](https://poser.pugx.org/moshi-studio/m-frame/license)](https://packagist.org/packages/moshi-studio/m-frame)
-
 M Frame es un micro Framework de PHP ideal para crear aplicaciones web y APIs RESTful de manera simple y rápida.
 
 ## Requisitos
