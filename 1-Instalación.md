@@ -48,7 +48,7 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)\?*$ index.php?__route__=/$1 [L,QSA]
 ```
 
-También debe configurar el DocumentRoot de su servidor apuntando al directorio `public`. El archivo index.php en este directorio recibe todas las solicitudes HTTP que ingresan a su aplicación, puede ayudarse creando un Virtual Host, no olvide registrar su nuevo dominio local `myproject.localhost` en `/etc/hosts`.
+También debe configurar el DocumentRoot de su servidor apuntando al directorio `public`. El archivo index.php en este directorio recibe todas las solicitudes HTTP que ingresan a su aplicación, puede ayudarse creando un Virtual Host.
 
 ```
 <VirtualHost *:80>
