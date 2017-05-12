@@ -1,6 +1,6 @@
-## Estructura de directorios
+## Estructura del directorio
 
-Por default la estructura de directorios es la siguiente: 
+Por default la estructura del directorio es la siguiente: 
 
 ```bash
 myproject/
@@ -25,7 +25,7 @@ myproject/
 
 ### Directorio App 
 
-El directorio `app` contiene el código principal de su aplicación. Este puede ser configurado de dos formas: 
+El directorio `app` contiene el código principal de su aplicación separado en los subdirectorios `Controller`, `Model` y `View`. Este puede ser [configurado]() con alguna de las siguientes formas posibles: 
 
 1. Con solo una aplicación (default):
 
@@ -61,29 +61,24 @@ myproject/
 └── src/
 ```
 
-Queda a su criterio decidir la [configuración]() de dicho directorio para tener una mejor organización de proyecto.
+También contiene el archivo `Router.php` con todas las definiciones de rutas para su aplicación. 
 
 ### Directorio Public
 
-El directorio `public` contiene el archivo index.php, que es el punto de entrada para todas las solicitudes HTTP ingresan a la aplicación. También contiene el directorio `assets` que almacena imágenes, CSS, Javascript, etc. 
+El directorio `public` contiene el archivo `index.php`, que es el punto de entrada para todas las solicitudes HTTP que recibe la aplicación, y el directorio `assets` que almacena imágenes, CSS, Javascript, etc. 
 
 ### Directorio Src
 
-El directorio `src` contiene tres subdirectorios: `Core`, `Helpers` y `Vendors`. 
+El directorio `src` contiene los subdirectorios `Core` donde se encuentran las clases core de M Frame, `Helpers` donde se crean clases que no forman parte del core pero que pueden mejorarlo añadiendo nuevas características y `Vendors` que contiene las dependencias de Composer.
 
-**Directorio Core**
-
-Como su nombre lo indica, contiene las clases core que hacen funcionar a M Frame. 
-
-**Directorio Helpers**
-
-Por default es un directorio vacío en el cual se crearán nuevas clases, los Helpers, que no forman parte del core de M Frame, pero que pueden mejorarlo añadiendo nuevas características y posibilidades.
-
-**Directorio Vendors**
-
-El directorio `Vendors` contiene las dependencias de Composer.
-
-## Archivos 
+También se encuentran los archivos `Boot.php` donde se inicializa toda la configuración de M Frame y `Config-Sample.ini` el archivo de configuración de entorno. 
 
 ## Configuración
+
+Una vez realizada la instalación de M Frame 
+
+### Configuración del entorno con Config.ini 
+
+
+## Nomenclatura
 
