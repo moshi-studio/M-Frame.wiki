@@ -82,3 +82,8 @@ Por default es un directorio vacío en el cual se crearán nuevas clases, los He
 **Directorio Vendors**
 
 El directorio `Vendors` contiene las dependencias de Composer.
+
+## Archivos 
+
+## Configuración
+
