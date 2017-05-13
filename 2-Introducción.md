@@ -1,3 +1,5 @@
+## Estructura del directorio
+
 Por default la estructura del directorio es la siguiente: 
 
 ```bash
@@ -70,15 +72,3 @@ El directorio `public` contiene el archivo `index.php`, que es el punto de entra
 El directorio `src` contiene los subdirectorios `Core` donde se encuentran las clases core de M Frame, `Helpers` donde se crean clases que no forman parte del core pero que pueden mejorarlo añadiendo nuevas características y `Vendors` que contiene las dependencias de Composer.
 
 También se encuentran los archivos `Boot.php` donde se inicializa toda la configuración de M Frame y `Config-Sample.ini` el archivo de configuración de entorno. 
-
-## Configuración
-
-Una vez realizada la instalación de M Frame debe decidir por alguna de las dos [configuraciones](https://github.com/Moshi-Studio/M-Frame/wiki/2-Introducci%C3%B3n#directorio-app) disponibles para aplicaciones.
-
-### Configuración para una sola aplicación
-
-### Configuración para varias aplicaciones
-
-### Configuración del entorno con Config.ini 
-
-## Nomenclatura
