@@ -50,9 +50,9 @@ RewriteRule ^(.*)\?*$ index.php?__route__=/$1 [L,QSA]
 
 Configuraciones comúnmente usadas con servidores Apache: 
 
-1. Accediendo por URL <http://localhost/myproject/public> en servidor local ([configuración]()).
-2. Crear Virtual Host en servidor local o desarrollo/producción apuntando Document Root al directorio `public`.
-3. Apuntar dominio a directorio `public` en servidor desarrollo/producción. 
+* Accediendo por URL <http://localhost/myproject/public> en servidor local (pasos para [configuración]()).
+* Crear Virtual Host en servidor local o desarrollo/producción apuntando Document Root al directorio `public`.
+* Apuntar dominio a directorio `public` en servidor desarrollo/producción. 
 
 ## Configuración de servidor Nginx 
 
