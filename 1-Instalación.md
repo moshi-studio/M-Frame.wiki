@@ -52,7 +52,7 @@ Configuraciones comúnmente usadas con servidores Apache:
 
 * Accediendo por URL <http://localhost/myproject/public> en servidor local (pasos para [configuración]()).
 * Crear Virtual Host en servidor local o desarrollo/producción apuntando Document Root al directorio `public`.
-* Apuntar dominio a directorio `public` en servidor desarrollo/producción. 
+* Apuntar dominio al directorio `public` en servidor desarrollo/producción. 
 
 ## Configuración de servidor Nginx 
 
