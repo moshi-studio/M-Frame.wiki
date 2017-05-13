@@ -16,17 +16,15 @@ el comando anterior creará un directorio llamado `myproject`.
 
 ## Instalación vía descarga de archivos
 
-Descargue los [archivos](https://github.com/Moshi-Studio/M-Frame/archive/master.zip) y descomprimalos en su DocumentRoot. Acceda al directorio `myproject` y ejecute:
+Descargue los [archivos](https://github.com/Moshi-Studio/M-Frame/archive/master.zip) y descomprimalos en su Document Root. Acceda al directorio `myproject` y ejecute:
 
 ```bash
 $ composer install
 ```
 
-## Servidor de desarrollo local
+## Servidor local
 
-Cuando trabaje de forma local puede hacer uso del `built-in PHP server`, si desea configurar un servidor de producción o pruebas puede hacerlo con [Apache](https://github.com/Moshi-Studio/M-Frame/wiki/1.-Instalaci%C3%B3n#configuraci%C3%B3n-de-servidor-apache) o [Nginx](https://github.com/Moshi-Studio/M-Frame/wiki/1.-Instalaci%C3%B3n#configuraci%C3%B3n-de-servidor-nginx). 
-
-Acceda al directorio `myproject` y ejecute:
+Cuando trabaje de forma local puede hacer uso del `built-in PHP server`. Acceda al directorio `myproject` y ejecute:
 
 ```bash
 $ php -S localhost:8000 -t public/ server.php
@@ -37,32 +35,24 @@ para comprobar que la instalación fue exitosa debe poder navegar entre los sigu
 * <http://localhost:8000>
 * <http://localhost:8000/subpage>
 
+o si desea configurar un servidor de producción/desarrollo puede hacerlo con [Apache](https://github.com/Moshi-Studio/M-Frame/wiki/1.-Instalaci%C3%B3n#configuraci%C3%B3n-de-servidor-apache) o [Nginx](https://github.com/Moshi-Studio/M-Frame/wiki/1.-Instalaci%C3%B3n#configuraci%C3%B3n-de-servidor-nginx). 
+
 ## Configuración de servidor Apache
 
-Para que el `Router` funcione se necesita tener `mod_rewrite` instalado y crear un archivo `.htaccess` en el directorio `myproject/public` con lo siguiente:  
+Para que el `Router` funcione se necesita tener `mod_rewrite` instalado y crear un archivo `.htaccess` en el directorio `public`.  
 
-```
+```bash
 RewriteEngine on
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)\?*$ index.php?__route__=/$1 [L,QSA]
 ```
 
-Posterior usted tiene dos opciones: 
+Configuraciones comúnmente usadas con servidores Apache: 
 
-1. Trabajar directamente sobre su DocumentRoot accediendo por URL <http://localhost/myproject/public>
-2. o crear un Virtual Host
-
-Si decide trabajar sobre su DocumentRoot deberá agregar seguir estas [instrucciones]() de configuración. 
-
-Si decide crear el Virtual Host debe configurar el DocumentRoot de su servidor apuntando al directorio `public`. 
-
-```
-<VirtualHost *:80>
-    DocumentRoot "/Applications/MAMP/htdocs/myproject/public"
-    ServerName myproject.localhost
-</VirtualHost>
-```
+1. Accediendo por URL <http://localhost/myproject/public> en servidor local ([configuración]()).
+2. Crear Virtual Host en servidor local o desarrollo/producción apuntando Document Root al directorio `public`.
+3. Apuntar dominio a directorio `public` en servidor desarrollo/producción. 
 
 ## Configuración de servidor Nginx 
 
