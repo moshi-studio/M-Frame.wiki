@@ -25,7 +25,7 @@ myproject/
 
 ### Directorio App 
 
-El directorio `app` contiene el código principal de su aplicación separado en los subdirectorios `Controller`, `Model` y `View`. Este puede ser [configurado]() con alguna de las siguientes formas posibles: 
+El directorio `app` contiene el código principal de su aplicación separado en los subdirectorios `Controller`, `Model` y `View`. Este puede ser [configurado](https://github.com/Moshi-Studio/M-Frame/wiki/2-Introducci%C3%B3n#configuraci%C3%B3n) con alguna de las siguientes formas posibles: 
 
 1. Con solo una aplicación (default):
 
@@ -75,10 +75,12 @@ También se encuentran los archivos `Boot.php` donde se inicializa toda la confi
 
 ## Configuración
 
-Una vez realizada la instalación de M Frame 
+Una vez realizada la instalación de M Frame debe decidir por alguna de las dos [configuraciones](https://github.com/Moshi-Studio/M-Frame/wiki/2-Introducci%C3%B3n#directorio-app) disponibles para aplicaciones.
 
-### Configuración del entorno con Config.ini 
+### Configuración para una sola aplicación
 
+### Configuración para varias aplicaciones
+
+### Configuración del entorno con Config.ini 
 
 ## Nomenclatura
-
