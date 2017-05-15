@@ -1,4 +1,4 @@
-## Documentación
+## Documentación
 
 1. [Instalación](https://github.com/Moshi-Studio/M-Frame/wiki/1.-Instalaci%C3%B3n)
 2. [Introducción](https://github.com/Moshi-Studio/M-Frame/wiki/2-Introducci%C3%B3n)
