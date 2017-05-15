@@ -1,5 +1,3 @@
-## Estructura del directorio
-
 Por default la estructura del directorio es la siguiente: 
 
 ```bash
