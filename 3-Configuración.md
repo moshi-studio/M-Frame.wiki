@@ -7,5 +7,3 @@ Una vez realizada la instalación de M Frame debe decidir por alguna de las dos 
 ### Configuración para varias aplicaciones
 
 ### Configuración del entorno con Config.ini 
-
-## Nomenclatura
